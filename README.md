@@ -22,7 +22,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,vite,tailwind,nextjs,nestjs,nodejs,express,prisma,postgres,mysql,django,py,spring,aws,githubactions,git,figma&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cvite%2Ctailwind%2Cnextjs%2Cnestjs%2Cnodejs%2Cexpress%2Cprisma%2Cpostgres%2Cmysql%2Cdjango%2Cpy%2Cspring%2Caws%2Cgithubactions%2Cgit%2Cfigma&perline=9&theme=dark" />
     <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,nextjs,nestjs,nodejs,express,prisma,postgres,mysql,django,py,spring,aws,githubactions,git,figma&perline=9&theme=light" alt="기술 스택" />
   </picture>
 </p>
