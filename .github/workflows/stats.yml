@@ -20,7 +20,7 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&locale=kr&theme=default
           path: profile/stats-light.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GRS_TOKEN || secrets.GITHUB_TOKEN }}   # GRS_TOKEN 을 넣으면 비공개 저장소 숫자까지 셈
 
       - name: 종합 카드 (어두운 화면)
         uses: stats-organization/github-readme-stats-action@v2
@@ -28,23 +28,7 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&locale=kr&theme=dark
           path: profile/stats-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: 많이 쓴 언어 (밝은 화면)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&locale=kr&theme=default
-          path: profile/langs-light.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: 많이 쓴 언어 (어두운 화면)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&locale=kr&theme=dark
-          path: profile/langs-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GRS_TOKEN || secrets.GITHUB_TOKEN }}   # GRS_TOKEN 을 넣으면 비공개 저장소 숫자까지 셈
 
       - name: 바뀐 카드 올리기
         run: |

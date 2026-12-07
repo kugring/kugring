@@ -158,10 +158,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kugring/kugring/main/profile/stats-dark.svg" />
     <img src="https://raw.githubusercontent.com/kugring/kugring/main/profile/stats-light.svg" alt="GitHub 통계" height="170" />
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kugring/kugring/main/profile/langs-dark.svg" />
-    <img src="https://raw.githubusercontent.com/kugring/kugring/main/profile/langs-light.svg" alt="많이 쓴 언어" height="170" />
-  </picture>
 </p>
 
 <p align="center">
