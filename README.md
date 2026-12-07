@@ -155,13 +155,6 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kugring/kugring/main/profile/stats-dark.svg" />
-    <img src="https://raw.githubusercontent.com/kugring/kugring/main/profile/stats-light.svg" alt="GitHub 통계" height="170" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kugring/kugring/output/snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/kugring/kugring/output/snake.svg" alt="잔디 먹는 뱀" />
   </picture>
