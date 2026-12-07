@@ -18,7 +18,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&locale=kr&theme=default
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&locale=kr&show=contributions&hide=commits&hide_rank=true&theme=default
           path: profile/stats-light.svg
           token: ${{ secrets.GRS_TOKEN || secrets.GITHUB_TOKEN }}   # GRS_TOKEN 을 넣으면 비공개 저장소 숫자까지 셈
 
@@ -26,7 +26,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&locale=kr&theme=dark
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&locale=kr&show=contributions&hide=commits&hide_rank=true&theme=dark
           path: profile/stats-dark.svg
           token: ${{ secrets.GRS_TOKEN || secrets.GITHUB_TOKEN }}   # GRS_TOKEN 을 넣으면 비공개 저장소 숫자까지 셈
 
